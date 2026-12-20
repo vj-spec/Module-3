@@ -9,9 +9,13 @@ To write a Python program that calculates the **sum of all elements** in a list.
 3. Print the result.
 
 ## 🧾 Program
-
-Add code here
-
+```
+L=[153,147,124,102] 
+print(sum(L)))
+```
 ## Output
 
+<img width="735" height="268" alt="image" src="https://github.com/user-attachments/assets/81f806b3-b115-40d8-b44f-c75fc8e842f0" />
+
 ## Result
+Thus, the program has been successfully executed.
